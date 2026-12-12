@@ -126,7 +126,7 @@ jupyter notebook
 
 **Note:** The MNIST dataset is automatically downloaded through TensorFlow Keras when it is loaded for the first time.
 
-# Conclusion
+## Conclusion
 
 This project demonstrates how Deep Learning and Convolutional Neural Networks can be used for handwritten digit recognition.
 
